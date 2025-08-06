@@ -192,5 +192,29 @@ h2 {
 /* Javascript */
 
 .item-selected {
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
     background-color: #c73b0e;
+    width: 150px;
+    border-radius: 20px;
+}
+
+.minus-btn {
+    background: none;
+    color: #ffffff;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.plus-btn {
+    background: none;
+    color: #ffffff;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
 }
