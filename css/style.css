@@ -187,3 +187,10 @@ h2 {
     }
 
 }
+
+
+/* Javascript */
+
+.item-selected {
+    background-color: #c73b0e;
+}
